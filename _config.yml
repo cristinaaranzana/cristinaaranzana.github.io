@@ -1,0 +1,27 @@
+title: "Cristina Aranzana"
+description: "PhD Candidate in Economics"
+email: "c.aranzana@ub.edu"
+
+baseurl: ""
+url: "https://cristinaaranzana.github.io"
+
+# optional line under email in the sidebar
+affiliation: "University of Barcelona · Institut d’Economia de Barcelona (IEB)"
+
+nav:
+  - title: "About"
+    url: "/#about"
+  - title: "Research"
+    url: "/#research"
+  - title: "Teaching"
+    url: "/#teaching"
+  - title: "CV"
+    url: "/attach/cv.pdf"
+    new_tab: true
+  - title: "Other"
+    url: "/other"
+
+social:
+  x: "https://x.com/c_aranzana"
+  bluesky: "https://bsky.app/profile/aranzana.bsky.social"
+  linkedin: "https://www.linkedin.com/in/cristinaaranzana/"
